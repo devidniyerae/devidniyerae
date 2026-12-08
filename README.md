@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Daniel Reyes 👋
 
-<!--
-**devidniyerae/devidniyerae** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software developer based in Austin, Texas. I build web applications and small automation tools, and I enjoy turning repetitive work into scripts.
 
-Here are some ideas to get you started:
+### What I work with
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Languages:** JavaScript, TypeScript, Python, Bash
+- **Frontend:** React, HTML, CSS
+- **Backend:** Node.js, Express, PostgreSQL
+- **Tools:** Linux, Docker, Git, VS Code
+
+### Currently
+
+- 🔭 Building a small task-management CLI in Python
+- 🌱 Learning more about system design and CI/CD
+- 💬 Ask me about web apps, APIs, and automation
+
+### A few principles I code by
+
+- Keep it simple until simple stops working
+- Automate the boring parts
+- Write READMEs your future self will thank you for
+
+Thanks for stopping by — feel free to look around my repositories.
